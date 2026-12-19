@@ -1,23 +1,8 @@
-# Console Translator — bản rebuild cá nhân
+# Console Translator — các chỉnh sửa cá nhân của tôi
 
-**Đây là bản không chính thức.** Kyozx là tác giả Console Translator. Tôi chỉnh sửa ứng dụng theo nhu cầu sử dụng của mình và chia sẻ bản portable tại đây.
+Đây là bản tùy chỉnh không chính thức. Tôi chỉ liệt kê những phần mình đã chỉnh sửa đến ngày 17/12/2026.
 
-[Tải bản portable mới nhất và xem ghi chú phát hành](https://github.com/TimTini/ConsoleTranslator-Releases/releases/latest)
-
-## Những thay đổi tôi đã chia sẻ trong [v1.3.9-portable.4](https://github.com/TimTini/ConsoleTranslator-Releases/releases/tag/v1.3.9-portable.4)
-
-Tôi giữ nền 1.3.9 và tích hợp một số tính năng từ bản PC 2.0.0.
-
-- **Dịch bằng API riêng.** Có thể chọn DeepSeek, OpenAI, OpenRouter, LM Studio, Ollama hoặc cấu hình máy chủ tương thích OpenAI. Ứng dụng lưu khóa theo máy chủ trong Windows Credential Manager.
-- **Nhận dạng chữ.** Có thể chọn Tự động, OneOCR, PaddleOCR hoặc Windows OCR. Mở lại ứng dụng để áp dụng. Nếu bộ đã chọn không khả dụng, ứng dụng sẽ thử bộ khác.
-- **Đọc lời thoại.** Thêm Google Cloud Text-to-Speech và ElevenLabs, cho phép chọn giọng, nghe thử và dừng cả yêu cầu đang chờ.
-- **Xử lý giới hạn dịch.** Khi gặp lỗi 429, ứng dụng ngừng thử các khóa khác của cùng nhà cung cấp cho câu hiện tại. Nếu có AI dự phòng, ứng dụng chờ tối đa 1,2 giây từ lúc nhận lỗi trước khi chuyển sang Bing.
-- **Bộ lọc và cấu hình.** Giữ bộ lọc **Chỉ dịch thoại** khi chuyển sang Bing, lưu lựa chọn **Dịch menu** sau khi đóng ứng dụng và sửa lỗi khôi phục cấu hình.
-- **Nhật ký.** Gộp lỗi lặp, giữ lỗi tối đa 7 ngày và cho phép xóa trong cài đặt.
-
-## Những thay đổi riêng của tôi đến ngày 17/12/2026
-
-**Các thay đổi dưới đây chưa có trong file ZIP v1.3.9-portable.4.**
+**Các chỉnh sửa dưới đây chưa có trong [bản ZIP v1.3.9-portable.4](https://github.com/TimTini/ConsoleTranslator-Releases/releases/tag/v1.3.9-portable.4).**
 
 ### Dịch phụ đề
 
