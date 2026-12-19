@@ -1,6 +1,4 @@
-# Console Translator Portable
-
-Đây là bản tùy chỉnh không chính thức. Các mục dưới đây mô tả những gì tôi đã chỉnh sửa so với **Console Translator PC 2.0.0 gốc**.
+# Console Translator Portable (không chính thức) — các chỉnh sửa so với PC 2.0.0 gốc
 
 ## Dịch phụ đề
 
