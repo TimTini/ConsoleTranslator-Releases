@@ -1,4 +1,4 @@
-# Console Translator Portable (không chính thức) — các chỉnh sửa so với bản gốc
+# Console Translator Portable 1.3.9-portable.6 (không chính thức) — các chỉnh sửa so với bản gốc
 
 ## Dịch phụ đề
 
@@ -21,10 +21,13 @@
 ## Giọng đọc
 
 - Mục **Tải thêm** nhận diện và cập nhật bộ VieNeu Turbo cũ. Có hai lựa chọn **Trúc Ly** và **Trúc Ly (bản gốc)**.
-- Chờ tối đa khoảng 45 giây để Turbo khởi động, giúp tránh mất câu đầu. Nếu luồng âm thanh bị ngắt, ứng dụng thử lấy lại phần còn thiếu từ mẫu âm thanh cuối cùng đã nhận đủ.
+- Dịch vụ giọng đọc chạy trên cổng trống do Windows tự chọn trên máy. Nếu dịch vụ dừng hoặc mất kết nối với cổng đang dùng, ứng dụng có thể khởi động lại trên một cổng trống khác mà không dừng các ứng dụng khác.
+- Chờ tối đa khoảng 45 giây để Turbo khởi động bình thường. Trong lúc phục hồi, một câu đang chờ có thể đợi tối đa 180 giây.
+- Nếu luồng âm thanh bị ngắt, ứng dụng thử lấy lại phần còn thiếu từ mẫu âm thanh cuối cùng đã nhận đủ.
 - Dừng tác vụ đọc nếu chờ quá 30 giây cho một khối âm thanh. Nếu chưa nhận được khối đầu tiên, dịch vụ trả lỗi thay vì báo thành công với âm thanh rỗng.
 - Khi tắt đọc cho một vùng, ứng dụng dừng câu đang phát và bỏ các câu đang chờ của riêng vùng đó. Tắt đọc toàn cục áp dụng cho mọi vùng.
 - Sửa lỗi giọng Turbo bổ sung xuất hiện lại sau khi đã xóa. Dịch vụ đọc kiểm tra cả dung lượng thực nhận khi tải dữ liệu lên và báo trạng thái chưa sẵn sàng khi bộ đọc chưa nạp xong.
+- Khắc phục lỗi treo trang cài đặt giọng đọc khi giao diện cập nhật nhiều lần.
 
 **Giới hạn của bản portable** — Chưa hỗ trợ hai bộ đọc Piper và Supertonic.
 
@@ -33,7 +36,7 @@
 - Chạy `Run-ConsoleTranslator.cmd` để dùng thư mục `Data` riêng. Thông tin trong Windows Credential Manager vẫn gắn với tài khoản Windows.
 - Thêm `Copy-OriginalConfig.cmd` để chép cài đặt, hồ sơ và danh mục game nếu có từ bản gốc. Công cụ kiểm tra dữ liệu và sao lưu các tệp đích trước khi ghi đè.
 - Kiểm tra thay đổi từ phiên khác trước khi lưu cài đặt hoặc hồ sơ game. Giữ dữ liệu hiện có khi tệp JSON bị lỗi và thông báo nếu không đọc hoặc ghi được.
-- Tự sửa đường dẫn Python khi di chuyển thư mục portable. Nếu cổng dịch vụ đang bận, ứng dụng chờ và giữ nguyên tiến trình đang dùng cổng.
+- Tự sửa đường dẫn Python khi di chuyển thư mục portable.
 - Chuyển sang cập nhật thủ công. Nút cập nhật trong mục **Hỗ trợ** mở trang phát hành của bản portable.
 
 ## Giao diện và nhật ký
